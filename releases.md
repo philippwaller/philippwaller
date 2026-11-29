@@ -1,5 +1,6 @@
 #### 🔭 Releases I've contributed to
 
+- [XKNX/knx-frontend](https://github.com/XKNX/knx-frontend) ([2026.11.29.210756](https://github.com/XKNX/knx-frontend/releases/tag/2026.11.29.210756), today) - Home Assistant Panel for managing the KNX integration
 - [XKNX/xknxproject](https://github.com/XKNX/xknxproject) ([3.12.0](https://github.com/XKNX/xknxproject/releases/tag/3.12.0), 3 days ago) - ETS project parser written in python
 - [home-assistant/core](https://github.com/home-assistant/core) ([2026.12.0b2](https://github.com/home-assistant/core/releases/tag/2026.12.0b2), 3 days ago) - :house_with_garden: Open source home automation that puts local control and privacy first.
 - [robertdebock/ansible-role-users](https://github.com/robertdebock/ansible-role-users) ([6.2.1](https://github.com/robertdebock/ansible-role-users/releases/tag/6.2.1), 1 week ago) - The purpose of this role is to add users and groups on your system.
