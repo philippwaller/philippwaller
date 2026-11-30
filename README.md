@@ -25,9 +25,9 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [XKNX/knx-frontend](https://github.com/XKNX/knx-frontend) ([2026.11.29.210756](https://github.com/XKNX/knx-frontend/releases/tag/2026.11.29.210756), today) - Home Assistant Panel for managing the KNX integration
-- [XKNX/xknxproject](https://github.com/XKNX/xknxproject) ([3.12.0](https://github.com/XKNX/xknxproject/releases/tag/3.12.0), 3 days ago) - ETS project parser written in python
-- [home-assistant/core](https://github.com/home-assistant/core) ([2026.12.0b2](https://github.com/home-assistant/core/releases/tag/2026.12.0b2), 3 days ago) - :house_with_garden: Open source home automation that puts local control and privacy first.
+- [XKNX/knx-frontend](https://github.com/XKNX/knx-frontend) ([2026.11.29.210756](https://github.com/XKNX/knx-frontend/releases/tag/2026.11.29.210756), 1 day ago) - Home Assistant Panel for managing the KNX integration
+- [XKNX/xknxproject](https://github.com/XKNX/xknxproject) ([3.12.0](https://github.com/XKNX/xknxproject/releases/tag/3.12.0), 4 days ago) - ETS project parser written in python
+- [home-assistant/core](https://github.com/home-assistant/core) ([2026.12.0b2](https://github.com/home-assistant/core/releases/tag/2026.12.0b2), 4 days ago) - :house_with_garden: Open source home automation that puts local control and privacy first.
 - [robertdebock/ansible-role-users](https://github.com/robertdebock/ansible-role-users) ([6.2.1](https://github.com/robertdebock/ansible-role-users/releases/tag/6.2.1), 1 week ago) - The purpose of this role is to add users and groups on your system.
 - [XKNX/knx-telegram-store](https://github.com/XKNX/knx-telegram-store) ([v0.16.0](https://github.com/XKNX/knx-telegram-store/releases/tag/v0.16.0), 2 weeks ago) - 
 - [philippwaller/helm-charts](https://github.com/philippwaller/helm-charts) ([external-service-1.0.9](https://github.com/philippwaller/helm-charts/releases/tag/external-service-1.0.9), 2 months ago) - Helm Chart Repository
@@ -64,7 +64,7 @@
 - [XKNX/xknxproject](https://github.com/XKNX/xknxproject) - ETS project parser written in python (2 months ago)
 - [SaladTechnologies/terraform-provider-salad-cloud](https://github.com/SaladTechnologies/terraform-provider-salad-cloud) - SaladCloud Terraform provider (3 months ago)
 - [favonia/cloudflare-ddns](https://github.com/favonia/cloudflare-ddns) - 🌟 A small, feature-rich, and robust Cloudflare DDNS updater (3 months ago)
-- [homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp) - Configure and automate Home Assistant with Claude, ChatGPT, and other AI assistants. (4 months ago)
+- [homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp) - Configure and automate Home Assistant with Claude, ChatGPT, and other AI assistants. (5 months ago)
 
 #### 👯 Check out some of my recent followers
 
