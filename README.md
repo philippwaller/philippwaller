@@ -8,7 +8,7 @@
 - [philippwaller/helm-charts](https://github.com/philippwaller/helm-charts) - Helm Chart Repository (2 months ago)
 - [philippwaller/xknx-workspace](https://github.com/philippwaller/xknx-workspace) - Reproducible development workspace for XKNX and Home Assistant KNX projects (2 months ago)
 - [XKNX/knx-telegram-store](https://github.com/XKNX/knx-telegram-store) -  (2 months ago)
-- [philippwaller/esphome-epaper-spectra6-133](https://github.com/philippwaller/esphome-epaper-spectra6-133) - A ESPHome display component for large-format 13.3″ Spectra 6 e-paper panels. (2 months ago)
+- [philippwaller/esphome-epaper-spectra6-133](https://github.com/philippwaller/esphome-epaper-spectra6-133) - A ESPHome display component for large-format 13.3″ Spectra 6 e-paper panels. (3 months ago)
 - [biozz/ansible-pre-commit-hooks](https://github.com/biozz/ansible-pre-commit-hooks) - A collection of pre-commit hooks, which are handy when using Ansible or Ansible Vault encryption. (11 months ago)
 - [robertdebock/ansible-role-users](https://github.com/robertdebock/ansible-role-users) - The purpose of this role is to add users and groups on your system. (11 months ago)
 
@@ -25,9 +25,9 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [robertdebock/ansible-role-users](https://github.com/robertdebock/ansible-role-users) ([6.2.2](https://github.com/robertdebock/ansible-role-users/releases/tag/6.2.2), 1 day ago) - The purpose of this role is to add users and groups on your system.
-- [home-assistant/core](https://github.com/home-assistant/core) ([2026.12.0](https://github.com/home-assistant/core/releases/tag/2026.12.0), 3 days ago) - :house_with_garden: Open source home automation that puts local control and privacy first.
-- [XKNX/knx-telegram-store](https://github.com/XKNX/knx-telegram-store) ([v0.16.0](https://github.com/XKNX/knx-telegram-store/releases/tag/v0.16.0), 2 weeks ago) - 
+- [robertdebock/ansible-role-users](https://github.com/robertdebock/ansible-role-users) ([6.2.2](https://github.com/robertdebock/ansible-role-users/releases/tag/6.2.2), 2 days ago) - The purpose of this role is to add users and groups on your system.
+- [home-assistant/core](https://github.com/home-assistant/core) ([2026.12.0](https://github.com/home-assistant/core/releases/tag/2026.12.0), 4 days ago) - :house_with_garden: Open source home automation that puts local control and privacy first.
+- [XKNX/knx-telegram-store](https://github.com/XKNX/knx-telegram-store) ([v0.16.0](https://github.com/XKNX/knx-telegram-store/releases/tag/v0.16.0), 3 weeks ago) - 
 - [philippwaller/helm-charts](https://github.com/philippwaller/helm-charts) ([external-service-1.0.9](https://github.com/philippwaller/helm-charts/releases/tag/external-service-1.0.9), 2 months ago) - Helm Chart Repository
 - [philippwaller/esphome-epaper-spectra6-133](https://github.com/philippwaller/esphome-epaper-spectra6-133) ([v0.5.0](https://github.com/philippwaller/esphome-epaper-spectra6-133/releases/tag/v0.5.0), 3 months ago) - A ESPHome display component for large-format 13.3″ Spectra 6 e-paper panels.
 - [See more...](https://github.com/philippwaller/philippwaller/blob/main/releases.md)
