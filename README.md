@@ -9,8 +9,8 @@
 - [philippwaller/xknx-workspace](https://github.com/philippwaller/xknx-workspace) - Reproducible development workspace for XKNX and Home Assistant KNX projects (2 months ago)
 - [XKNX/knx-telegram-store](https://github.com/XKNX/knx-telegram-store) -  (3 months ago)
 - [philippwaller/esphome-epaper-spectra6-133](https://github.com/philippwaller/esphome-epaper-spectra6-133) - A ESPHome display component for large-format 13.3″ Spectra 6 e-paper panels. (3 months ago)
-- [biozz/ansible-pre-commit-hooks](https://github.com/biozz/ansible-pre-commit-hooks) - A collection of pre-commit hooks, which are handy when using Ansible or Ansible Vault encryption. (11 months ago)
-- [robertdebock/ansible-role-users](https://github.com/robertdebock/ansible-role-users) - The purpose of this role is to add users and groups on your system. (11 months ago)
+- [biozz/ansible-pre-commit-hooks](https://github.com/biozz/ansible-pre-commit-hooks) - A collection of pre-commit hooks, which are handy when using Ansible or Ansible Vault encryption. (1 year ago)
+- [robertdebock/ansible-role-users](https://github.com/robertdebock/ansible-role-users) - The purpose of this role is to add users and groups on your system. (1 year ago)
 
 #### 🌱 My latest projects
 
@@ -25,7 +25,7 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [home-assistant/core](https://github.com/home-assistant/core) ([2026.12.3](https://github.com/home-assistant/core/releases/tag/2026.12.3), 3 days ago) - :house_with_garden: Open source home automation that puts local control and privacy first.
+- [home-assistant/core](https://github.com/home-assistant/core) ([2026.12.3](https://github.com/home-assistant/core/releases/tag/2026.12.3), 4 days ago) - :house_with_garden: Open source home automation that puts local control and privacy first.
 - [robertdebock/ansible-role-users](https://github.com/robertdebock/ansible-role-users) ([6.6.0](https://github.com/robertdebock/ansible-role-users/releases/tag/6.6.0), 1 week ago) - The purpose of this role is to add users and groups on your system.
 - [XKNX/knx-telegram-store](https://github.com/XKNX/knx-telegram-store) ([v0.16.0](https://github.com/XKNX/knx-telegram-store/releases/tag/v0.16.0), 1 month ago) - 
 - [philippwaller/helm-charts](https://github.com/philippwaller/helm-charts) ([external-service-1.0.9](https://github.com/philippwaller/helm-charts/releases/tag/external-service-1.0.9), 2 months ago) - Helm Chart Repository
