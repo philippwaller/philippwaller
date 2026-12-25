@@ -25,7 +25,7 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [home-assistant/core](https://github.com/home-assistant/core) ([2026.12.3](https://github.com/home-assistant/core/releases/tag/2026.12.3), 5 days ago) - :house_with_garden: Open source home automation that puts local control and privacy first.
+- [home-assistant/core](https://github.com/home-assistant/core) ([2026.12.3](https://github.com/home-assistant/core/releases/tag/2026.12.3), 6 days ago) - :house_with_garden: Open source home automation that puts local control and privacy first.
 - [robertdebock/ansible-role-users](https://github.com/robertdebock/ansible-role-users) ([6.6.0](https://github.com/robertdebock/ansible-role-users/releases/tag/6.6.0), 1 week ago) - The purpose of this role is to add users and groups on your system.
 - [XKNX/knx-telegram-store](https://github.com/XKNX/knx-telegram-store) ([v0.16.0](https://github.com/XKNX/knx-telegram-store/releases/tag/v0.16.0), 1 month ago) - 
 - [philippwaller/helm-charts](https://github.com/philippwaller/helm-charts) ([external-service-1.0.9](https://github.com/philippwaller/helm-charts/releases/tag/external-service-1.0.9), 2 months ago) - Helm Chart Repository
@@ -55,7 +55,7 @@
 
 - [XKNX/knx-specifications](https://github.com/XKNX/knx-specifications) -  (2 months ago)
 - [Sduniii/KoNfiX](https://github.com/Sduniii/KoNfiX) -  (2 months ago)
-- [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev) - Paradev is an open-source Codex App and Conductor alternative. Orchestrate an army coding agents in parallel with your own subscriptions. (2 months ago)
+- [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev) - Paradev is an open-source Codex App and Conductor alternative. Orchestrate an army coding agents in parallel with your own subscriptions. (3 months ago)
 - [marvin-w/ha-soniox](https://github.com/marvin-w/ha-soniox) - AI! Soniox HA Voice PE integration (3 months ago)
 - [XKNX/knx-telegram-store](https://github.com/XKNX/knx-telegram-store) -  (3 months ago)
 - [XKNX/xknx-editor](https://github.com/XKNX/xknx-editor) - XKNX Editor to program and mange KNX devices (3 months ago)
